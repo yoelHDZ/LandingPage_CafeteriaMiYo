@@ -1,0 +1,70 @@
+body{
+    background-color: #f7d5a2;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+}
+h1{
+    font-size: 2.5rem;
+    color: #4a2c11;
+    margin-top: 20px;
+    transition: color 0.3s ease;
+}
+h2 {
+    font-size: 2rem;
+    color: #6f4e37;
+}
+h1:hover {
+    color: #c87941;
+}
+header {
+    background-color: #ebdcb9;
+    padding: 30px;
+    border-bottom: 3px solid #6f4e37;
+}
+descripcion-box {
+    width: 80%;
+    max-width: 600px;
+    margin: auto; /* Centrado requerido */
+    padding: 20px;
+    border: 2px solid #6f4e37;
+    background-color: #ffffff;
+}
+.img-principal {
+    max-width: 100%;
+    width: 500px;
+    height: auto;
+    border-radius: 15px;
+    margin: auto;
+    display: block;
+}
+
+.card-content-text {
+    font-size: 0.95rem;
+    color: #555555;
+}
+
+.enlace-footer {
+    color: #ebdcb9;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.enlace-footer:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(111, 78, 55, 0.3);
+}
